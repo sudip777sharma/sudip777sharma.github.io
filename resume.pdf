@@ -1,0 +1,611 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R /F3 5 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/sudip777sharma)
+>> /Border [ 0 0 0 ] /Rect [ 435.2258 747.4394 460.1218 757.0394 ] /Subtype /Link /Type /Annot
+>>
+endobj
+5 0 obj
+<<
+/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+6 0 obj
+<<
+/Annots [ 4 0 R ] /Contents 11 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 10 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+7 0 obj
+<<
+/Contents 12 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 10 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+8 0 obj
+<<
+/PageMode /UseNone /Pages 10 0 R /Type /Catalog
+>>
+endobj
+9 0 obj
+<<
+/Author (Sudeep Sharma) /CreationDate (D:20261128212427+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261128212427+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (Software Engineer - Java Backend and Applied AI) /Title (Sudeep Sharma - Resume) /Trapped /False
+>>
+endobj
+10 0 obj
+<<
+/Count 2 /Kids [ 6 0 R 7 0 R ] /Type /Pages
+>>
+endobj
+11 0 obj
+<<
+/Length 7677
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.796078 .835294 .882353 RG
+.4 w
+n 48.18898 36.85039 m 547.0866 36.85039 l S
+BT /F1 7 Tf 8.4 TL ET
+.32549 .384314 .45098 rg
+BT 1 0 0 1 48.18898 24.09449 Tm (Sudeep Sharma | Resume) Tj T* ET
+BT 1 0 0 1 524.9036 24.09449 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 54.18898 775.0394 cm
+q
+.078431 .14902 .239216 rg
+BT 1 0 0 1 0 3 Tm /F2 21 Tf 24 TL 164.0898 0 Td (Sudeep Sharma) Tj T* -164.0898 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 761.0394 cm
+q
+BT 1 0 0 1 0 2.7 Tm 121.205 0 Td 12 TL /F2 9.3 Tf .090196 .419608 .603922 rg (Digital Specialist Engineer | Java Backend & Applied AI) Tj T* -121.205 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 747.0394 cm
+q
+BT 1 0 0 1 0 2 Tm 80.96482 0 Td 10 TL /F1 8 Tf .32549 .384314 .45098 rg (+91 8280901077) Tj ( ) Tj (  |  ) Tj ( ) Tj (sudip777sharma@gmail.com) Tj ( ) Tj (  |  ) Tj ( ) Tj (Pune, Maharashtra, India) Tj ( ) Tj (  |  ) Tj ( ) Tj .090196 .419608 .603922 rg (GitHub) Tj T* -80.96482 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 742.0394 cm
+Q
+q
+1 0 0 1 54.18898 739.8894 cm
+q
+1.15 w
+1 J
+.078431 .14902 .239216 RG
+n 0 0 m 486.8976 0 l S
+Q
+Q
+q
+1 0 0 1 54.18898 719.8894 cm
+q
+.078431 .14902 .239216 rg
+BT 1 0 0 1 0 1.6 Tm /F2 9.4 Tf 11 TL (PROFESSIONAL SUMMARY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 715.4394 cm
+q
+.45 w
+1 J
+.796078 .835294 .882353 RG
+n 0 0 m 486.8976 0 l S
+Q
+Q
+q
+1 0 0 1 54.18898 661.9394 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 0 42.4 Tm /F1 8.1 Tf 10.1 TL (Backend-focused Software Engineer with 2+ years of experience developing backend services and full-stack applications using Java,) Tj T* (Spring Boot, REST APIs, MySQL and AWS. Experienced in API development across microservices, application debugging, database) Tj T* (optimisation, Java version migration, API security remediation and CI/CD workflows. Exploring Agentic AI engineering, including local) Tj T* (LLM integration, model routing, deterministic tool execution and computer-use automation. Strong foundation in Data Structures and) Tj T* (Algorithms.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 641.9394 cm
+q
+.078431 .14902 .239216 rg
+BT 1 0 0 1 0 1.6 Tm /F2 9.4 Tf 11 TL (TECHNICAL SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 637.4894 cm
+q
+.45 w
+1 J
+.796078 .835294 .882353 RG
+n 0 0 m 486.8976 0 l S
+Q
+Q
+q
+1 0 0 1 54.18898 624.8894 cm
+q
+BT 1 0 0 1 0 1.7 Tm 9.6 TL /F2 7.9 Tf .121569 .160784 .215686 rg (Programming Languages:) Tj /F1 7.9 Tf ( Java, Python, JavaScript, TypeScript, C++) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 613.4894 cm
+q
+BT 1 0 0 1 0 1.7 Tm 9.6 TL /F2 7.9 Tf .121569 .160784 .215686 rg (Backend:) Tj /F1 7.9 Tf ( Spring Boot, Spring MVC, Spring Data JPA, Hibernate, REST APIs, Node.js, Express.js, Flask) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 602.0894 cm
+q
+BT 1 0 0 1 0 1.7 Tm 9.6 TL /F2 7.9 Tf .121569 .160784 .215686 rg (Frontend:) Tj /F1 7.9 Tf ( React.js, Next.js, Tailwind CSS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 590.6894 cm
+q
+BT 1 0 0 1 0 1.7 Tm 9.6 TL /F2 7.9 Tf .121569 .160784 .215686 rg (Cloud & Databases:) Tj /F1 7.9 Tf ( AWS Lambda, API Gateway, S3, DynamoDB, MySQL, MongoDB) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 569.6894 cm
+q
+BT 1 0 0 1 0 11.3 Tm 9.6 TL /F2 7.9 Tf .121569 .160784 .215686 rg (AI / Agentic AI:) Tj /F1 7.9 Tf ( LLM Integration, Function Calling, Tool Execution, Model Routing, Agent Orchestration, Deterministic Skills, Local LLMs,) Tj T* (Vision Models) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 558.2894 cm
+q
+BT 1 0 0 1 0 1.7 Tm 9.6 TL /F2 7.9 Tf .121569 .160784 .215686 rg (Tools & DevOps:) Tj /F1 7.9 Tf ( Git, Maven, Jenkins, IntelliJ IDEA, Postman, Kibana, 42Crunch, Ollama, llama.cpp, Playwright, JNA, GitHub Copilot) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 537.2894 cm
+q
+BT 1 0 0 1 0 11.3 Tm 9.6 TL /F2 7.9 Tf .121569 .160784 .215686 rg (Core Concepts:) Tj /F1 7.9 Tf ( Data Structures & Algorithms, OOP, Multithreading, Microservices, System Design, Database Indexing, API Security,) Tj T* (CI/CD) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 517.2894 cm
+q
+.078431 .14902 .239216 rg
+BT 1 0 0 1 0 1.6 Tm /F2 9.4 Tf 11 TL (PROFESSIONAL EXPERIENCE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 512.8394 cm
+q
+.45 w
+1 J
+.796078 .835294 .882353 RG
+n 0 0 m 486.8976 0 l S
+Q
+Q
+q
+1 0 0 1 48.18898 499.6394 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.078431 .14902 .239216 rg
+BT 1 0 0 1 0 1.7 Tm /F2 8.5 Tf 10.2 TL (Digital Specialist Engineer \(DSE\) | Infosys) Tj T* ET
+Q
+Q
+q
+1 0 0 1 362.8346 0 cm
+q
+.090196 .419608 .603922 rg
+BT 1 0 0 1 0 1.7 Tm /F2 8.5 Tf 10.2 TL 44.89199 0 Td (August 2024 \226 Present) Tj T* -44.89199 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 54.18898 490.1394 cm
+q
+.32549 .384314 .45098 rg
+BT 1 0 0 1 0 1.7 Tm /F3 7.8 Tf 9.5 TL (India) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 477.3394 cm
+q
+.090196 .419608 .603922 rg
+BT 1 0 0 1 0 1.7 Tm /F2 8.1 Tf 9.8 TL (Client Engagement \227 Verizon) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 456.4394 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 9 11.5 Tm /F1 7.9 Tf 9.7 TL -6 0 Td (\177 Designed and developed multiple RESTful APIs using Java, Spring Boot and MySQL, implementing end-to-end functionality across) Tj T* 6 0 Td (multiple microservices.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 435.3394 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 9 11.5 Tm /F1 7.9 Tf 9.7 TL -6 0 Td (\177 Developed search APIs supporting multiple business categories, integrating backend services through REST APIs to enable) Tj T* 6 0 Td (cross-category information retrieval.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 423.9394 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 9 1.8 Tm /F1 7.9 Tf 9.7 TL -6 0 Td (\177 Designed and implemented a dedicated MySQL indexing table to improve search efficiency and data accessibility.) Tj T* 6 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 402.8394 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 9 11.5 Tm /F1 7.9 Tf 9.7 TL -6 0 Td (\177 Contributed to migrating five microservices from Java 21 to Java 25 using existing AI-assisted migration skills and GitHub Copilot;) Tj T* 6 0 Td (resolved compatibility issues and validated changes through builds and testing.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 381.7394 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 9 11.5 Tm /F1 7.9 Tf 9.7 TL -6 0 Td (\177 Investigated and resolved application defects, including blocker-level issues, using Kibana logs and IntelliJ IDEA to trace errors and) Tj T* 6 0 Td (identify root causes.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 360.6394 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 9 11.5 Tm /F1 7.9 Tf 9.7 TL -6 0 Td (\177 Addressed API security findings identified through 42Crunch static and dynamic security scans and developed unit tests for existing Java) Tj T* 6 0 Td (microservices.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 349.2394 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 9 1.8 Tm /F1 7.9 Tf 9.7 TL -6 0 Td (\177 Executed Jenkins-based build and deployment pipelines for microservices and supported application releases.) Tj T* 6 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 336.4394 cm
+q
+.090196 .419608 .603922 rg
+BT 1 0 0 1 0 1.7 Tm /F2 8.1 Tf 9.8 TL (Internal Project \227 AWS Resource Tag Management Dashboard) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 315.5394 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 9 11.5 Tm /F1 7.9 Tf 9.7 TL -6 0 Td (\177 Developed a React-based dashboard for AWS resource tag management, integrating AWS Lambda \(Node.js\), API Gateway, DynamoDB) Tj T* 6 0 Td (and Amazon S3.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 304.1394 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 9 1.8 Tm /F1 7.9 Tf 9.7 TL -6 0 Td (\177 Implemented serverless backend functionality and frontend workflows for resource management and CRUD operations.) Tj T* 6 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 292.7394 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 9 1.8 Tm /F1 7.9 Tf 9.7 TL -6 0 Td (\177 Contributed to S3-based bulk data upload and processing workflows, application integration and deployment.) Tj T* 6 0 Td ET
+Q
+Q
+ 
+endstream
+endobj
+12 0 obj
+<<
+/Length 6460
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.796078 .835294 .882353 RG
+.4 w
+n 48.18898 36.85039 m 547.0866 36.85039 l S
+BT /F1 7 Tf 8.4 TL ET
+.32549 .384314 .45098 rg
+BT 1 0 0 1 48.18898 24.09449 Tm (Sudeep Sharma | Resume) Tj T* ET
+BT 1 0 0 1 524.9036 24.09449 Tm (Page 2) Tj T* ET
+Q
+q
+1 0 0 1 54.18898 788.0394 cm
+q
+.078431 .14902 .239216 rg
+BT 1 0 0 1 0 1.6 Tm /F2 9.4 Tf 11 TL (PROJECTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 783.5894 cm
+q
+.45 w
+1 J
+.796078 .835294 .882353 RG
+n 0 0 m 486.8976 0 l S
+Q
+Q
+q
+1 0 0 1 48.18898 770.3894 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.078431 .14902 .239216 rg
+BT 1 0 0 1 0 1.7 Tm /F2 8.5 Tf 10.2 TL (MARK \227 Local-First Autonomous AI Agent) Tj T* ET
+Q
+Q
+q
+1 0 0 1 362.8346 0 cm
+q
+BT 1 0 0 1 0 1.7 Tm 15.16749 0 Td 10.2 TL /F2 8.5 Tf .090196 .419608 .603922 rg (Independent R) Tj (&D; / Prototype) Tj T* -15.16749 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 54.18898 760.8894 cm
+q
+.32549 .384314 .45098 rg
+BT 1 0 0 1 0 1.7 Tm /F3 7.8 Tf 9.5 TL (Java, Spring Boot, Ollama, llama.cpp, React, Playwright, JNA, Vision Models) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 741.4894 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 9 11.5 Tm /F1 7.9 Tf 9.7 TL -6 0 Td (\177 Explored a local-first agent architecture prioritising quantized local LLMs through Ollama/llama.cpp, with provider routing and optional) Tj T* 6 0 Td (cloud-model fallback for demanding planning, replanning and execution tasks.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 720.3894 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 9 11.5 Tm /F1 7.9 Tf 9.7 TL -6 0 Td (\177 Evaluated lightweight quantized language and vision models for CPU-only environments, considering inference latency, memory) Tj T* 6 0 Td (consumption, model capability and reduced dependence on paid API calls.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 699.2894 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 9 11.5 Tm /F1 7.9 Tf 9.7 TL -6 0 Td (\177 Prototyped an L0 deterministic skill engine \(Ultra Instinct\) for matching predefined workflows and executing known operations with fewer) Tj T* 6 0 Td (LLM round-trips through task segmentation and structured execution paths.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 678.1894 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 9 11.5 Tm /F1 7.9 Tf 9.7 TL -6 0 Td (\177 Explored browser and Windows desktop automation using Playwright and JNA, complemented by screenshot capture and local) Tj T* 6 0 Td (vision-model integration for UI perception and failure recovery.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 657.0894 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 9 11.5 Tm /F1 7.9 Tf 9.7 TL -6 0 Td (\177 Designed structured tool contracts with argument validation, preconditions, postconditions, execution-state tracking and risk-based) Tj T* 6 0 Td (permission checks to constrain model-generated actions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 635.9894 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 9 11.5 Tm /F1 7.9 Tf 9.7 TL -6 0 Td (\177 Explored approval workflows for consequential operations, structured tool observations, failure handling and completion verification to) Tj T* 6 0 Td (prevent unverified agent-generated success claims.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.18898 624.0894 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.078431 .14902 .239216 rg
+BT 1 0 0 1 0 1.7 Tm /F2 8.5 Tf 10.2 TL (InterviewBuddy247 \227 Independent Full-Stack Project) Tj T* ET
+Q
+Q
+q
+1 0 0 1 362.8346 0 cm
+q
+.090196 .419608 .603922 rg
+BT 1 0 0 1 0 1.7 Tm /F2 8.5 Tf 10.2 TL 37.79449 0 Td (August 2023 \226 July 2024) Tj T* -37.79449 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 54.18898 614.5894 cm
+q
+.32549 .384314 .45098 rg
+BT 1 0 0 1 0 1.7 Tm /F3 7.8 Tf 9.5 TL (React.js, Node.js, Flask, AWS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 604.8894 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 9 1.8 Tm /F1 7.9 Tf 9.7 TL -6 0 Td (\177 Designed and developed a full-stack mock interview platform to support interactive interview preparation.) Tj T* 6 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 593.4894 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 9 1.8 Tm /F1 7.9 Tf 9.7 TL -6 0 Td (\177 Implemented frontend workflows using React and integrated backend functionality using Node.js and Flask.) Tj T* 6 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 582.0894 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 9 1.8 Tm /F1 7.9 Tf 9.7 TL -6 0 Td (\177 Worked on product development, application features, deployment and iterative improvements based on user feedback.) Tj T* 6 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 570.6894 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 9 1.8 Tm /F1 7.9 Tf 9.7 TL -6 0 Td (\177 Built and evolved the platform with adoption among 50+ students.) Tj T* 6 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 550.6894 cm
+q
+.078431 .14902 .239216 rg
+BT 1 0 0 1 0 1.6 Tm /F2 9.4 Tf 11 TL (ACHIEVEMENTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 546.2394 cm
+q
+.45 w
+1 J
+.796078 .835294 .882353 RG
+n 0 0 m 486.8976 0 l S
+Q
+Q
+q
+1 0 0 1 54.18898 533.5394 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 9 1.8 Tm /F1 7.9 Tf 9.7 TL -6 0 Td (\177 CodeChef: 4-Star | Peak Rating: 1806) Tj T* 6 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 522.1394 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 9 1.8 Tm /F1 7.9 Tf 9.7 TL -6 0 Td (\177 Codeforces: Specialist | Peak Rating: 1408) Tj T* 6 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 510.7394 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 9 1.8 Tm /F1 7.9 Tf 9.7 TL -6 0 Td (\177 LeetCode: Knight | Peak Rating: 1802) Tj T* 6 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 499.3394 cm
+q
+.121569 .160784 .215686 rg
+BT 1 0 0 1 9 1.8 Tm /F1 7.9 Tf 9.7 TL -6 0 Td (\177 Solved 800+ problems across competitive programming platforms.) Tj T* 6 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.18898 479.3394 cm
+q
+.078431 .14902 .239216 rg
+BT 1 0 0 1 0 1.6 Tm /F2 9.4 Tf 11 TL (EDUCATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 474.8894 cm
+q
+.45 w
+1 J
+.796078 .835294 .882353 RG
+n 0 0 m 486.8976 0 l S
+Q
+Q
+q
+1 0 0 1 48.18898 461.6894 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.078431 .14902 .239216 rg
+BT 1 0 0 1 0 1.7 Tm /F2 8.5 Tf 10.2 TL (Veer Surendra Sai University of Technology \(VSSUT\), Burla) Tj T* ET
+Q
+Q
+q
+1 0 0 1 362.8346 0 cm
+q
+.090196 .419608 .603922 rg
+BT 1 0 0 1 0 1.7 Tm /F2 8.5 Tf 10.2 TL 37.79449 0 Td (August 2019 \226 July 2023) Tj T* -37.79449 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 54.18898 451.5894 cm
+q
+BT 1 0 0 1 0 2 Tm 10.1 TL /F1 8.1 Tf .121569 .160784 .215686 rg (Bachelor of Technology \227 Electronics & Telecommunication Engineering) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.18898 439.0894 cm
+q
+BT 1 0 0 1 0 2 Tm 10.1 TL /F2 8.1 Tf .121569 .160784 .215686 rg (CGPA:) Tj /F1 8.1 Tf ( 7.92/10 | Graduated with Distinction) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000061 00000 n 
+0000000112 00000 n 
+0000000219 00000 n 
+0000000331 00000 n 
+0000000516 00000 n 
+0000000631 00000 n 
+0000000854 00000 n 
+0000001059 00000 n 
+0000001128 00000 n 
+0000001449 00000 n 
+0000001515 00000 n 
+0000009244 00000 n 
+trailer
+<<
+/ID 
+[<9be313c602d172209aa1bb6db8ac035a><9be313c602d172209aa1bb6db8ac035a>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 9 0 R
+/Root 8 0 R
+/Size 13
+>>
+startxref
+15756
+%%EOF
