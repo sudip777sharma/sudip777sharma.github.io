@@ -1,278 +1,287 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sudeep Sharma | Backend Engineer</title>
-    <!-- Tailwind CSS via CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Font Awesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: { sans: ['Inter', 'sans-serif'] },
-                    colors: {
-                        darkBg: '#0f172a',
-                        cardBg: '#1e293b',
-                        accent: '#38bdf8'
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        body { font-family: 'Inter', sans-serif; background-color: #0f172a; color: #f8fafc; }
-        .gradient-text { background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-image: linear-gradient(to right, #38bdf8, #818cf8); }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1120">
+  <meta name="description" content="Sudeep Sharma — Backend-focused Software Engineer working with Java, Spring Boot, AWS, React and Agentic AI.">
+  <title>Sudeep Sharma | Software Engineer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = { theme: { extend: {
+      fontFamily: { sans: ['Inter', 'sans-serif'] },
+      colors: { ink: '#0b1120', panel: '#111c30', accent: '#38bdf8' }
+    }}};
+  </script>
+  <style>
+    :root { color-scheme: dark; }
+    body { font-family: Inter, sans-serif; background:#0b1120; color:#e5edf8; }
+    .gradient-text { background:linear-gradient(90deg,#38bdf8,#a78bfa); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .card { background:#111c30; border:1px solid #24334d; }
+    .muted { color:#9aabc3; }
+    .section-label { color:#7dd3fc; letter-spacing:.12em; text-transform:uppercase; font-size:.75rem; font-weight:700; }
+    a:focus-visible, button:focus-visible { outline:2px solid #38bdf8; outline-offset:3px; }
+  </style>
 </head>
-<body class="antialiased selection:bg-accent selection:text-darkBg">
-
-    <!-- Navbar -->
-    <nav class="fixed w-full z-50 bg-darkBg/90 backdrop-blur-md border-b border-gray-800">
-        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
-            <a href="#" class="text-xl font-bold tracking-tighter">sudip777<span class="text-accent">sharma</span></a>
-            <div class="space-x-6 text-sm font-medium hidden md:block">
-                <a href="#about" class="hover:text-accent transition">About</a>
-                <a href="#skills" class="hover:text-accent transition">Skills</a>
-                <a href="#experience" class="hover:text-accent transition">Experience</a>
-                <a href="#projects" class="hover:text-accent transition">Projects</a>
-                <a href="#contact" class="hover:text-accent transition">Contact</a>
-            </div>
-        </div>
+<body class="antialiased">
+  <header class="sticky top-0 z-50 border-b border-slate-800/90 bg-ink/90 backdrop-blur">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4" aria-label="Main navigation">
+      <a href="#home" class="text-lg font-extrabold tracking-tight">sudip777<span class="text-sky-400">sharma</span></a>
+      <div class="hidden items-center gap-6 text-sm text-slate-300 md:flex">
+        <a class="hover:text-sky-300" href="#about">About</a>
+        <a class="hover:text-sky-300" href="#skills">Skills</a>
+        <a class="hover:text-sky-300" href="#experience">Experience</a>
+        <a class="hover:text-sky-300" href="#projects">Projects</a>
+        <a class="hover:text-sky-300" href="#contact">Contact</a>
+      </div>
+      <a href="https://github.com/sudip777sharma" target="_blank" rel="noopener noreferrer" class="text-sm text-slate-300 hover:text-sky-300"><i class="fa-brands fa-github mr-1"></i> GitHub</a>
     </nav>
+  </header>
 
-    <!-- Hero Section -->
-    <section id="about" class="min-h-screen flex items-center pt-20">
-        <div class="max-w-6xl mx-auto px-4 w-full">
-            <div class="max-w-3xl">
-                <p class="text-accent font-semibold mb-4 tracking-wide">Hi, I'm Sudeep Sharma.</p>
-                <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">
-                    I architect <span class="gradient-text">scalable APIs</span> & build cloud-native applications.
-                </h1>
-                <p class="text-gray-400 text-lg md:text-xl mb-10 leading-relaxed">
-                    Full-Stack Engineer (2 YoE) | Java, Spring Boot, React, AWS. Optimizing enterprise APIs and building serverless AI-app generators using Spring AI.
-                </p>
-                <div class="flex flex-wrap gap-4">
-                    <a href="#projects" class="bg-accent text-darkBg px-8 py-3 rounded-lg font-bold hover:bg-sky-400 transition transform hover:-translate-y-1">View My Work</a>
-                    <a href="https://github.com/sudip777sharma" target="_blank" class="border border-gray-600 px-8 py-3 rounded-lg font-bold hover:border-accent hover:text-accent transition flex items-center gap-2">
-                        <i class="fab fa-github"></i> GitHub
-                    </a>
-                </div>
-            </div>
+  <main>
+    <section id="home" class="flex min-h-[76vh] items-center px-5 py-20">
+      <div class="mx-auto w-full max-w-6xl">
+        <p class="mb-5 font-semibold text-sky-300">Hi, I'm Sudeep Sharma.</p>
+        <h1 class="max-w-4xl text-4xl font-extrabold leading-tight tracking-tight sm:text-6xl">I build <span class="gradient-text">backend systems</span>, cloud applications and AI-powered tools.</h1>
+        <p class="muted mt-7 max-w-3xl text-lg leading-8">Backend-focused Software Engineer with 2+ years of experience in Java, Spring Boot, REST APIs, SQL and AWS. Interested in distributed systems, developer tooling and practical Agentic AI.</p>
+        <div class="mt-9 flex flex-wrap gap-3">
+          <a href="#projects" class="rounded-lg bg-sky-400 px-6 py-3 font-semibold text-slate-950 transition hover:bg-sky-300">Explore projects</a>
+          <a href="https://github.com/sudip777sharma" target="_blank" rel="noopener noreferrer" class="rounded-lg border border-slate-600 px-6 py-3 font-semibold hover:border-sky-300 hover:text-sky-300"><i class="fa-brands fa-github mr-2"></i>GitHub profile</a>
         </div>
+      </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="py-20 bg-cardBg/50">
-        <div class="max-w-6xl mx-auto px-4">
-            <h2 class="text-3xl font-bold mb-12 flex items-center gap-2"><i class="fas fa-terminal text-accent"></i> Core Arsenal</h2>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="bg-cardBg p-6 rounded-xl border border-gray-800 hover:border-accent transition">
-                    <h3 class="text-xl font-bold mb-4 border-b border-gray-700 pb-2">Backend & AI</h3>
-                    <ul class="space-y-2 text-gray-400">
-                        <li><i class="fas fa-check text-accent mr-2"></i> Java 8+ / Spring Boot</li>
-                        <li><i class="fas fa-check text-accent mr-2"></i> Spring AI (LLM Orchestration)</li>
-                        <li><i class="fas fa-check text-accent mr-2"></i> Node.js</li>
-                        <li><i class="fas fa-check text-accent mr-2"></i> Microservices & REST APIs</li>
-                    </ul>
-                </div>
-                <div class="bg-cardBg p-6 rounded-xl border border-gray-800 hover:border-accent transition">
-                    <h3 class="text-xl font-bold mb-4 border-b border-gray-700 pb-2">Cloud & Database</h3>
-                    <ul class="space-y-2 text-gray-400">
-                        <li><i class="fas fa-check text-accent mr-2"></i> AWS (Lambda, API Gateway)</li>
-                        <li><i class="fas fa-check text-accent mr-2"></i> DynamoDB</li>
-                        <li><i class="fas fa-check text-accent mr-2"></i> Hibernate / JPA Optimization</li>
-                        <li><i class="fas fa-check text-accent mr-2"></i> Serverless Architecture</li>
-                    </ul>
-                </div>
-                <div class="bg-cardBg p-6 rounded-xl border border-gray-800 hover:border-accent transition">
-                    <h3 class="text-xl font-bold mb-4 border-b border-gray-700 pb-2">Frontend Interfaces</h3>
-                    <ul class="space-y-2 text-gray-400">
-                        <li><i class="fas fa-check text-accent mr-2"></i> React.js</li>
-                        <li><i class="fas fa-check text-accent mr-2"></i> TailwindCSS</li>
-                        <li><i class="fas fa-check text-accent mr-2"></i> ShadCN UI</li>
-                        <li><i class="fas fa-check text-accent mr-2"></i> Infinite Scrolling Implementation</li>
-                    </ul>
-                </div>
-            </div>
+    <section id="about" class="border-y border-slate-800 bg-slate-900/40 px-5 py-16">
+      <div class="mx-auto grid max-w-6xl gap-10 md:grid-cols-[1.5fr_1fr]">
+        <div>
+          <p class="section-label mb-3">About</p>
+          <h2 class="text-3xl font-bold">Engineering reliable software, learning by building.</h2>
+          <p class="muted mt-5 leading-8">I work primarily on Java backend development and enterprise applications. My experience includes building REST APIs, integrating microservices, investigating application defects, database optimisation, security remediation and Java platform migration. Outside work, I explore full-stack products and local-first AI agents.</p>
         </div>
+        <div class="card rounded-2xl p-6">
+          <p class="section-label mb-4">Quick facts</p>
+          <div class="space-y-4 text-sm">
+            <div class="flex justify-between gap-4"><span class="muted">Current role</span><span class="text-right font-medium">Digital Specialist Engineer</span></div>
+            <div class="flex justify-between gap-4"><span class="muted">Organisation</span><span class="font-medium">Infosys</span></div>
+            <div class="flex justify-between gap-4"><span class="muted">Focus</span><span class="text-right font-medium">Backend & Applied AI</span></div>
+            <div class="flex justify-between gap-4"><span class="muted">Education</span><span class="text-right font-medium">B.Tech, VSSUT</span></div>
+            <div class="flex justify-between gap-4"><span class="muted">Location</span><span class="font-medium">India</span></div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Experience Section -->
-    <section id="experience" class="py-20">
-        <div class="max-w-6xl mx-auto px-4">
-            <h2 class="text-3xl font-bold mb-12 flex items-center gap-2"><i class="fas fa-briefcase text-accent"></i> Experience</h2>
-
-            <div class="relative border-l border-gray-700 ml-3 md:ml-4 space-y-10">
-                <article class="relative ml-8 md:ml-10 bg-cardBg p-6 md:p-8 rounded-xl border border-gray-800 hover:border-gray-600 transition">
-                    <span class="absolute -left-[2.55rem] md:-left-[3.05rem] top-8 w-5 h-5 rounded-full bg-accent border-4 border-darkBg"></span>
-                    <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-3 mb-5">
-                        <div>
-                            <h3 class="text-xl md:text-2xl font-bold">Software Engineer</h3>
-                            <p class="text-accent font-semibold mt-1">Infosys <span class="text-gray-500 font-normal">• Bengaluru, India</span></p>
-                        </div>
-                        <span class="w-fit bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-bold">Aug 2024 - Present</span>
-                    </div>
-                    <p class="text-gray-400 leading-relaxed mb-5">
-                        Contributing to scalable AWS-based data management systems across React frontends, Spring Boot APIs, and serverless backend workflows.
-                    </p>
-                    <ul class="space-y-3 text-gray-400 mb-6">
-                        <li class="flex gap-3"><i class="fas fa-arrow-right text-accent mt-1"></i><span>Built an AWS resource-tags management dashboard using React, Lambda, and DynamoDB.</span></li>
-                        <li class="flex gap-3"><i class="fas fa-arrow-right text-accent mt-1"></i><span>Enhanced scalable RESTful backend services with Java, Spring Boot, and Lambda-based CRUD workflows.</span></li>
-                        <li class="flex gap-3"><i class="fas fa-arrow-right text-accent mt-1"></i><span>Optimized JPA/Hibernate queries, supported S3 bulk-upload pipelines, and improved CI/CD workflows with Jenkins.</span></li>
-                        <li class="flex gap-3"><i class="fas fa-arrow-right text-accent mt-1"></i><span>Strengthened API security through 42Crunch testing and improved large-data performance with pagination and efficient rendering.</span></li>
-                    </ul>
-                    <div class="flex flex-wrap gap-2 text-xs font-mono text-gray-300">
-                        <span class="bg-gray-800 px-2 py-1 rounded">Java</span>
-                        <span class="bg-gray-800 px-2 py-1 rounded">Spring Boot</span>
-                        <span class="bg-gray-800 px-2 py-1 rounded">AWS</span>
-                        <span class="bg-gray-800 px-2 py-1 rounded">React</span>
-                    </div>
-                </article>
-
-                <article class="relative ml-8 md:ml-10 bg-cardBg p-6 md:p-8 rounded-xl border border-gray-800 hover:border-gray-600 transition">
-                    <span class="absolute -left-[2.55rem] md:-left-[3.05rem] top-8 w-5 h-5 rounded-full bg-accent border-4 border-darkBg"></span>
-                    <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-3 mb-5">
-                        <div>
-                            <h3 class="text-xl md:text-2xl font-bold">Full Stack Engineer</h3>
-                            <p class="text-accent font-semibold mt-1">InterviewBuddy247 <span class="text-gray-500 font-normal">• Bengaluru, India</span></p>
-                        </div>
-                        <span class="w-fit bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-bold">Aug 2023 - Jul 2024</span>
-                    </div>
-                    <p class="text-gray-400 leading-relaxed mb-5">
-                        Spearheaded the end-to-end development of InterviewBuddy, a full-stack mock-interview platform.
-                    </p>
-                    <ul class="space-y-3 text-gray-400 mb-6">
-                        <li class="flex gap-3"><i class="fas fa-arrow-right text-accent mt-1"></i><span>Built product features across React, Node.js, Flask, and AWS.</span></li>
-                        <li class="flex gap-3"><i class="fas fa-arrow-right text-accent mt-1"></i><span>Led product design, real-time features, CI/CD, and iterative improvements guided by users.</span></li>
-                    </ul>
-                    <div class="flex flex-wrap gap-2 text-xs font-mono text-gray-300">
-                        <span class="bg-gray-800 px-2 py-1 rounded">React</span>
-                        <span class="bg-gray-800 px-2 py-1 rounded">Node.js</span>
-                        <span class="bg-gray-800 px-2 py-1 rounded">Flask</span>
-                        <span class="bg-gray-800 px-2 py-1 rounded">AWS</span>
-                    </div>
-                </article>
-            </div>
+    <section id="skills" class="px-5 py-20">
+      <div class="mx-auto max-w-6xl">
+        <p class="section-label mb-3">Skills</p>
+        <h2 class="mb-10 text-3xl font-bold">Technologies I work with</h2>
+        <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+          <article class="card rounded-xl p-6"><h3 class="mb-4 font-bold">Backend</h3><p class="muted text-sm leading-7">Java, Spring Boot, Spring MVC, Spring Data JPA, Hibernate, REST APIs, Node.js, Express.js</p></article>
+          <article class="card rounded-xl p-6"><h3 class="mb-4 font-bold">Frontend</h3><p class="muted text-sm leading-7">React.js, Next.js, TypeScript, JavaScript, Tailwind CSS</p></article>
+          <article class="card rounded-xl p-6"><h3 class="mb-4 font-bold">Cloud & Data</h3><p class="muted text-sm leading-7">AWS Lambda, API Gateway, S3, DynamoDB, MySQL, MongoDB</p></article>
+          <article class="card rounded-xl p-6"><h3 class="mb-4 font-bold">AI & Engineering Tools</h3><p class="muted text-sm leading-7">LLM integration, tool calling, Ollama, llama.cpp, Playwright, JNA, Git, Maven, Jenkins, Kibana</p></article>
         </div>
+      </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="py-20">
-        <div class="max-w-6xl mx-auto px-4">
-            <h2 class="text-3xl font-bold mb-12 flex items-center gap-2"><i class="fas fa-code-branch text-accent"></i> Featured Work</h2>
-            
-            <div class="space-y-12">
-                <!-- Project 1 -->
-                <div class="group bg-cardBg p-8 rounded-xl border border-gray-800 hover:border-gray-600 transition flex flex-col md:flex-row gap-8">
-                    <div class="md:w-2/3">
-                        <div class="flex justify-between items-start mb-4">
-                            <h3 class="text-2xl font-bold">AWS Resource Management Dashboard</h3>
-                            <span class="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-bold">Full Stack</span>
-                        </div>
-                        <p class="text-gray-400 mb-6 leading-relaxed">
-                            Built a full-stack dashboard to make AWS resources easier to manage. The application extends visibility into resource tags with a workflow for viewing and updating resource metadata through a React interface and a serverless AWS backend.
-                        </p>
-                        <div class="flex flex-wrap gap-2 text-xs font-mono text-gray-300">
-                            <span class="bg-gray-800 px-2 py-1 rounded">React</span>
-                            <span class="bg-gray-800 px-2 py-1 rounded">AWS Lambda</span>
-                            <span class="bg-gray-800 px-2 py-1 rounded">API Gateway</span>
-                            <span class="bg-gray-800 px-2 py-1 rounded">DynamoDB</span>
-                            <span class="bg-gray-800 px-2 py-1 rounded">AWS Resource Tags</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="group bg-cardBg p-8 rounded-xl border border-gray-800 hover:border-gray-600 transition flex flex-col md:flex-row gap-8">
-                    <div class="md:w-2/3">
-                        <div class="flex justify-between items-start mb-4">
-                            <h3 class="text-2xl font-bold">AI App Generator (Lovable Clone)</h3>
-                            <span class="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-bold">In Progress</span>
-                        </div>
-                        <p class="text-gray-400 mb-6 leading-relaxed">
-                            Currently developing an AI-driven application generator leveraging the new Spring AI framework. Orchestrating complex LLM prompts directly within a Java backend to dynamically generate and output production-ready code blocks, bridging the gap between enterprise architecture and generative AI.
-                        </p>
-                        <div class="flex flex-wrap gap-2 text-xs font-mono text-gray-300">
-                            <span class="bg-gray-800 px-2 py-1 rounded">Java</span>
-                            <span class="bg-gray-800 px-2 py-1 rounded">Spring Boot</span>
-                            <span class="bg-gray-800 px-2 py-1 rounded">Spring AI</span>
-                            <span class="bg-gray-800 px-2 py-1 rounded">LLM Integration</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="group bg-cardBg p-8 rounded-xl border border-gray-800 hover:border-gray-600 transition flex flex-col md:flex-row gap-8">
-                    <div class="md:w-2/3">
-                        <div class="flex justify-between items-start mb-4">
-                            <h3 class="text-2xl font-bold">Distributed Payment Gateway (Razorpay-Inspired)</h3>
-                            <span class="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-bold">In Progress</span>
-                        </div>
-                        <p class="text-gray-400 mb-6 leading-relaxed">
-                            Building a distributed payment gateway inspired by Razorpay, with a banking simulator for end-to-end payment flows. Designing the core domain, merchant and order APIs, and a payment-initiation API that uses the Strategy pattern to support multiple payment methods.
-                        </p>
-                        <div class="flex flex-wrap gap-2 text-xs font-mono text-gray-300">
-                            <span class="bg-gray-800 px-2 py-1 rounded">Java</span>
-                            <span class="bg-gray-800 px-2 py-1 rounded">Spring Boot</span>
-                            <span class="bg-gray-800 px-2 py-1 rounded">Spring Security</span>
-                            <span class="bg-gray-800 px-2 py-1 rounded">Kafka</span>
-                            <span class="bg-gray-800 px-2 py-1 rounded">Redis</span>
-                            <span class="bg-gray-800 px-2 py-1 rounded">Webhooks</span>
-                        </div>
-                        <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-gray-400">
-                            <p class="flex gap-2"><i class="fas fa-check text-accent mt-1"></i><span>Applying idempotency, rate limiting, transaction locking, and Redis caching for reliable payment APIs.</span></p>
-                            <p class="flex gap-2"><i class="fas fa-check text-accent mt-1"></i><span>Exploring Kafka and the Outbox pattern for dependable asynchronous event processing.</span></p>
-                            <p class="flex gap-2"><i class="fas fa-check text-accent mt-1"></i><span>Implementing API-key authentication, webhooks, and state machines to manage payment lifecycles.</span></p>
-                            <p class="flex gap-2"><i class="fas fa-check text-accent mt-1"></i><span>Extending the platform with vault services, card payments, payment adapters, and production-minded schema design.</span></p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 4 -->
-                <div class="group bg-cardBg p-8 rounded-xl border border-gray-800 hover:border-gray-600 transition flex flex-col md:flex-row gap-8">
-                    <div class="md:w-2/3">
-                        <div class="flex justify-between items-start mb-4">
-                            <h3 class="text-2xl font-bold">Dashboard Main</h3>
-                            <span class="bg-accent/10 text-accent px-3 py-1 rounded-full text-xs font-bold">Full Stack</span>
-                        </div>
-                        <p class="text-gray-400 mb-6 leading-relaxed">
-                            Designed and developed a full-stack dashboard to manage structured data and business workflows. Built Spring Boot backend services with CRUD, filtering, and version-control capabilities, while creating a performant React interface for large datasets.
-                        </p>
-                        <div class="flex flex-wrap gap-2 text-xs font-mono text-gray-300">
-                            <span class="bg-gray-800 px-2 py-1 rounded">Java</span>
-                            <span class="bg-gray-800 px-2 py-1 rounded">Spring Boot</span>
-                            <span class="bg-gray-800 px-2 py-1 rounded">React</span>
-                            <span class="bg-gray-800 px-2 py-1 rounded">AWS Lambda</span>
-                            <span class="bg-gray-800 px-2 py-1 rounded">API Gateway</span>
-                            <span class="bg-gray-800 px-2 py-1 rounded">S3</span>
-                            <span class="bg-gray-800 px-2 py-1 rounded">DynamoDB</span>
-                        </div>
-                    </div>
-                </div>
+    <section id="experience" class="border-y border-slate-800 bg-slate-900/40 px-5 py-20">
+      <div class="mx-auto max-w-6xl">
+        <p class="section-label mb-3">Experience</p>
+        <h2 class="mb-10 text-3xl font-bold">Professional experience</h2>
+        <article class="card rounded-2xl p-6 md:p-8">
+          <div class="flex flex-col justify-between gap-2 sm:flex-row">
+            <div><h3 class="text-xl font-bold">Digital Specialist Engineer (DSE)</h3><p class="mt-1 font-semibold text-sky-300">Infosys</p></div>
+            <span class="h-fit rounded-full bg-sky-400/10 px-3 py-1 text-xs font-semibold text-sky-300">Aug 2024 – Present</span>
+          </div>
+          <div class="mt-7 space-y-7">
+            <div>
+              <h4 class="mb-3 font-semibold text-slate-100">Client engagement — Verizon</h4>
+              <ul class="muted list-disc space-y-2 pl-5 text-sm leading-7">
+                <li>Designed and developed REST APIs using Java, Spring Boot and MySQL, implementing end-to-end functionality across multiple microservices.</li>
+                <li>Built search APIs across business categories, integrating downstream services through REST APIs to retrieve and consolidate relevant results.</li>
+                <li>Designed a MySQL indexing table to improve search efficiency and data accessibility.</li>
+                <li>Contributed to migrating five microservices from Java 21 to Java 25 using existing AI-assisted migration skills and GitHub Copilot; resolved compatibility issues and validated changes through builds and tests.</li>
+                <li>Investigated and resolved application defects, including blocker-level issues, using Kibana logs and IntelliJ IDEA to trace root causes.</li>
+                <li>Addressed API security findings from 42Crunch static and dynamic scans and developed unit tests for existing Java microservices.</li>
+                <li>Used Jenkins pipelines to build and deploy microservices.</li>
+              </ul>
             </div>
-        </div>
+            <div class="border-t border-slate-700 pt-6">
+              <h4 class="mb-3 font-semibold text-slate-100">Internal project — AWS Resource Tag Management Dashboard</h4>
+              <ul class="muted list-disc space-y-2 pl-5 text-sm leading-7">
+                <li>Developed a React dashboard for AWS resource-tag management, integrating Node.js AWS Lambda functions, API Gateway, DynamoDB and S3.</li>
+                <li>Implemented serverless backend functionality and frontend workflows for resource management and CRUD operations.</li>
+                <li>Contributed to S3-based bulk data upload and processing workflows, application integration and deployment.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <!-- Contact & Footer -->
-    <section id="contact" class="py-20 bg-cardBg/50 border-t border-gray-800 text-center">
-        <div class="max-w-3xl mx-auto px-4">
-            <h2 class="text-3xl font-bold mb-6">Let's Build Something.</h2>
-            <p class="text-gray-400 mb-8">Currently open for new opportunities in full-stack and backend engineering.</p>
-            <a href="mailto:your-email@example.com" class="bg-accent text-darkBg px-8 py-3 rounded-lg font-bold hover:bg-sky-400 transition inline-flex items-center gap-2">
-                <i class="fas fa-paper-plane"></i> Get In Touch
-            </a>
-            
-            <div class="mt-12 flex justify-center gap-6 text-gray-400">
-                <a href="https://github.com/sudip777sharma" target="_blank" class="hover:text-accent transition text-2xl"><i class="fab fa-github"></i></a>
-                <a href="#" class="hover:text-accent transition text-2xl"><i class="fab fa-linkedin"></i></a>
-            </div>
+    <section id="projects" class="px-5 py-20">
+      <div class="mx-auto max-w-6xl">
+        <p class="section-label mb-3">Selected work</p>
+        <h2 class="mb-3 text-3xl font-bold">Projects</h2>
+        <p class="muted mb-10 max-w-2xl">A focused selection of engineering projects and experiments. Repository links open the source code and documentation.</p>
+        <div class="grid gap-5 lg:grid-cols-2">
+          <article class="card flex flex-col rounded-2xl p-6">
+            <div class="mb-4 flex items-start justify-between gap-3"><h3 class="text-xl font-bold">MARK — Autonomous Agent Prototype</h3><span class="rounded-full bg-violet-400/10 px-3 py-1 text-xs text-violet-300">R&D / Prototype</span></div>
+            <p class="muted flex-1 text-sm leading-7">Explores a local-first agent architecture with LLM orchestration, provider routing, bounded tool execution and verification. The codebase includes browser, filesystem, desktop and system tools, with work on deterministic skills, tool contracts, human approval and screenshot-based perception.</p>
+            <div class="mt-5 flex flex-wrap gap-2 text-xs text-slate-300"><span class="rounded bg-slate-800 px-2 py-1">Java</span><span class="rounded bg-slate-800 px-2 py-1">Spring Boot</span><span class="rounded bg-slate-800 px-2 py-1">Ollama / llama.cpp</span><span class="rounded bg-slate-800 px-2 py-1">Playwright</span><span class="rounded bg-slate-800 px-2 py-1">JNA</span><span class="rounded bg-slate-800 px-2 py-1">Vision</span></div>
+            <a class="mt-6 inline-flex items-center gap-2 font-semibold text-sky-300 hover:text-sky-200" href="https://github.com/sudip777sharma/mark" target="_blank" rel="noopener noreferrer">View repository <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i></a>
+          </article>
+
+          <article class="card flex flex-col rounded-2xl p-6">
+            <div class="mb-4 flex items-start justify-between gap-3"><h3 class="text-xl font-bold">Hand Gesture Mouse & Keyboard Control</h3><span class="rounded-full bg-sky-400/10 px-3 py-1 text-xs text-sky-300">Computer Vision</span></div>
+            <p class="muted flex-1 text-sm leading-7">An experimental computer-vision project exploring gesture-based desktop interaction, including cursor movement, clicking, object dragging, and window actions.</p>
+            <div class="mt-5 flex flex-wrap gap-2 text-xs text-slate-300"><span class="rounded bg-slate-800 px-2 py-1">Computer Vision</span><span class="rounded bg-slate-800 px-2 py-1">Gesture Recognition</span><span class="rounded bg-slate-800 px-2 py-1">Desktop Interaction</span></div>
+            <a class="mt-6 inline-flex items-center gap-2 font-semibold text-sky-300 hover:text-sky-200" href="https://github.com/sudip777sharma/hand_gesture_mouse_keyboard_control" target="_blank" rel="noopener noreferrer">View repository <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i></a>
+          </article>
+
+          <article class="card flex flex-col rounded-2xl p-6">
+            <div class="mb-4 flex items-start justify-between gap-3"><h3 class="text-xl font-bold">InterviewBuddy247</h3><span class="rounded-full bg-emerald-400/10 px-3 py-1 text-xs text-emerald-300">Independent project</span></div>
+            <p class="muted flex-1 text-sm leading-7">A full-stack mock interview platform built to support interview preparation, with React-based interfaces and Node.js/Flask backend components. Previously used by 50+ students.</p>
+            <div class="mt-5 flex flex-wrap gap-2 text-xs text-slate-300"><span class="rounded bg-slate-800 px-2 py-1">React</span><span class="rounded bg-slate-800 px-2 py-1">Node.js</span><span class="rounded bg-slate-800 px-2 py-1">Flask</span><span class="rounded bg-slate-800 px-2 py-1">AWS</span></div>
+          </article>
+
+          <article class="card flex flex-col rounded-2xl p-6">
+            <div class="mb-4 flex items-start justify-between gap-3"><h3 class="text-xl font-bold">Delivero — Food Delivery App</h3><span class="rounded-full bg-sky-400/10 px-3 py-1 text-xs text-sky-300">Application</span></div>
+            <p class="muted flex-1 text-sm leading-7">A food-delivery application concept with restaurant discovery, menu browsing, cart, ordering and order-tracking flows. See the repository README for screenshots and implementation details.</p>
+            <div class="mt-5 flex flex-wrap gap-2 text-xs text-slate-300"><span class="rounded bg-slate-800 px-2 py-1">Mobile / App UI</span><span class="rounded bg-slate-800 px-2 py-1">Food Delivery</span></div>
+            <a class="mt-6 inline-flex items-center gap-2 font-semibold text-sky-300 hover:text-sky-200" href="https://github.com/sudip777sharma/delivero" target="_blank" rel="noopener noreferrer">View repository <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i></a>
+          </article>
+
+          <article class="card flex flex-col rounded-2xl p-6">
+            <div class="mb-4 flex items-start justify-between gap-3"><h3 class="text-xl font-bold">Dynamic Programming Visualizer</h3><span class="rounded-full bg-sky-400/10 px-3 py-1 text-xs text-sky-300">Learning project</span></div>
+            <p class="muted flex-1 text-sm leading-7">An interactive experiment for visualising recursive and dynamic-programming execution, including function-call structure and intermediate results.</p>
+            <a class="mt-6 inline-flex items-center gap-2 font-semibold text-sky-300 hover:text-sky-200" href="https://github.com/sudip777sharma/dynamic_programming_visualizer" target="_blank" rel="noopener noreferrer">View repository <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i></a>
+          </article>
+
+          <article class="card flex flex-col rounded-2xl p-6">
+            <div class="mb-4 flex items-start justify-between gap-3"><h3 class="text-xl font-bold">Shipment Management — JSONPowerDB</h3><span class="rounded-full bg-sky-400/10 px-3 py-1 text-xs text-sky-300">Database application</span></div>
+            <p class="muted flex-1 text-sm leading-7">A shipment-management CRUD application exploring JSONPowerDB and REST-based data operations.</p>
+            <a class="mt-6 inline-flex items-center gap-2 font-semibold text-sky-300 hover:text-sky-200" href="https://github.com/sudip777sharma/JPDB_shipment_Management" target="_blank" rel="noopener noreferrer">View repository <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i></a>
+          </article>
+
+          <article class="card flex flex-col rounded-2xl p-6">
+            <div class="mb-4 flex items-start justify-between gap-3"><h3 class="text-xl font-bold">Jarvis & Cursor Animation</h3><span class="rounded-full bg-sky-400/10 px-3 py-1 text-xs text-sky-300">Frontend experiment</span></div>
+            <p class="muted flex-1 text-sm leading-7">A lightweight HTML/CSS experiment featuring a Jarvis-inspired visual animation and custom cursor effects.</p>
+            <a class="mt-6 inline-flex items-center gap-2 font-semibold text-sky-300 hover:text-sky-200" href="https://github.com/sudip777sharma/jarvis_and_cursor_animation" target="_blank" rel="noopener noreferrer">View repository <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i></a>
+          </article>
+
+          <article class="card flex flex-col rounded-2xl p-6">
+            <div class="mb-4 flex items-start justify-between gap-3"><h3 class="text-xl font-bold">Iron Man Knockout</h3><span class="rounded-full bg-sky-400/10 px-3 py-1 text-xs text-sky-300">Android game</span></div>
+            <p class="muted flex-1 text-sm leading-7">An Android arcade-style game built with Java and XML in Android Studio, featuring tap-based movement, firing and score tracking.</p>
+            <a class="mt-6 inline-flex items-center gap-2 font-semibold text-sky-300 hover:text-sky-200" href="https://github.com/sudip777sharma/iron_man_knockout" target="_blank" rel="noopener noreferrer">View repository <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i></a>
+          </article>
         </div>
+        <div class="mt-8 text-center">
+          <a href="https://github.com/sudip777sharma?tab=repositories" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg border border-slate-600 px-6 py-3 font-semibold hover:border-sky-300 hover:text-sky-300">Browse all public GitHub repositories <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i></a>
+        </div>
+      </div>
     </section>
 
+    <section id="github-projects" class="border-y border-slate-800 bg-slate-900/40 px-5 py-16">
+      <div class="mx-auto max-w-6xl">
+        <details class="group">
+          <summary class="flex cursor-pointer list-none items-center justify-between gap-4">
+            <div><p class="section-label mb-2">GitHub</p><h2 class="text-2xl font-bold">All public repositories</h2><p class="muted mt-2 text-sm">Automatically loaded from GitHub when this page opens.</p></div>
+            <span class="rounded-lg border border-slate-600 px-4 py-2 text-sm font-semibold group-open:border-sky-400 group-open:text-sky-300">Browse <i class="fa-solid fa-chevron-down ml-2 text-xs"></i></span>
+          </summary>
+          <div class="mt-7">
+            <p id="github-repo-status" class="muted mb-4 text-sm" aria-live="polite">Loading public repositories…</p>
+            <div id="github-repositories" class="grid gap-4 md:grid-cols-2 lg:grid-cols-3"></div>
+            <p class="muted mt-5 text-xs">This list includes public, non-fork repositories owned by this GitHub account. Private repositories are never displayed.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="achievements" class="border-y border-slate-800 bg-slate-900/40 px-5 py-16">
+      <div class="mx-auto max-w-6xl">
+        <p class="section-label mb-3">Problem solving</p>
+        <h2 class="mb-8 text-3xl font-bold">Competitive programming</h2>
+        <div class="grid gap-4 sm:grid-cols-3">
+          <div class="card rounded-xl p-5"><p class="muted text-sm">CodeChef</p><p class="mt-2 text-2xl font-bold">4-Star</p><p class="muted text-sm">Peak rating: 1806</p></div>
+          <div class="card rounded-xl p-5"><p class="muted text-sm">Codeforces</p><p class="mt-2 text-2xl font-bold">Specialist</p><p class="muted text-sm">Peak rating: 1408</p></div>
+          <div class="card rounded-xl p-5"><p class="muted text-sm">LeetCode</p><p class="mt-2 text-2xl font-bold">Knight</p><p class="muted text-sm">Peak rating: 1802</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="px-5 py-20 text-center">
+      <div class="mx-auto max-w-3xl">
+        <p class="section-label mb-3">Contact</p>
+        <h2 class="text-3xl font-bold">Let's connect.</h2>
+        <p class="muted mt-4">Interested in backend engineering, cloud platforms and applied AI opportunities.</p>
+        <a href="mailto:sudip777sharma@gmail.com" class="mt-8 inline-flex items-center gap-2 rounded-lg bg-sky-400 px-6 py-3 font-semibold text-slate-950 hover:bg-sky-300"><i class="fa-regular fa-envelope"></i> Email me</a>
+        <div class="mt-8 flex justify-center gap-7 text-2xl text-slate-400">
+          <a aria-label="GitHub" href="https://github.com/sudip777sharma" target="_blank" rel="noopener noreferrer" class="hover:text-sky-300"><i class="fa-brands fa-github"></i></a>
+          <a aria-label="Email" href="mailto:sudip777sharma@gmail.com" class="hover:text-sky-300"><i class="fa-regular fa-envelope"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="border-t border-slate-800 px-5 py-6 text-center text-xs text-slate-500">© <span id="year"></span> Sudeep Sharma</footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Live public repository index. The curated project cards above remain hand-picked.
+    const repoContainer = document.getElementById('github-repositories');
+    const repoStatus = document.getElementById('github-repo-status');
+
+    function addRepoCard(repo) {
+      const card = document.createElement('article');
+      card.className = 'card rounded-xl p-5';
+      const title = document.createElement('a');
+      title.href = repo.html_url;
+      title.target = '_blank';
+      title.rel = 'noopener noreferrer';
+      title.className = 'font-semibold text-sky-300 hover:text-sky-200';
+      title.textContent = repo.name;
+      const description = document.createElement('p');
+      description.className = 'muted mt-2 min-h-12 text-sm leading-6';
+      description.textContent = repo.description || 'No repository description has been added yet.';
+      const metadata = document.createElement('div');
+      metadata.className = 'mt-4 flex flex-wrap gap-2';
+      [repo.language, ...(repo.topics || []).slice(0, 4)].filter(Boolean).forEach(label => {
+        const tag = document.createElement('span');
+        tag.className = 'rounded bg-slate-800 px-2 py-1 text-xs text-slate-300';
+        tag.textContent = label;
+        metadata.appendChild(tag);
+      });
+      card.append(title, description, metadata);
+      repoContainer.appendChild(card);
+    }
+
+    async function loadPublicRepositories() {
+      try {
+        const response = await fetch('https://api.github.com/users/sudip777sharma/repos?type=owner&sort=updated&per_page=100', {
+          headers: { 'Accept': 'application/vnd.github+json' }
+        });
+        if (!response.ok) throw new Error('GitHub API returned ' + response.status);
+        const repositories = await response.json();
+        const visible = repositories
+          .filter(repo => !repo.private && !repo.fork && repo.name !== 'sudip777sharma.github.io' && repo.name !== 'sudip777sharma')
+          .sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at));
+        visible.forEach(addRepoCard);
+        repoStatus.textContent = visible.length + ' public repositories loaded from GitHub.';
+      } catch (error) {
+        repoStatus.textContent = 'Could not load repositories right now. You can browse them directly on GitHub.';
+        const link = document.createElement('a');
+        link.href = 'https://github.com/sudip777sharma?tab=repositories';
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.className = 'font-semibold text-sky-300 underline';
+        link.textContent = 'Open GitHub repositories';
+        repoStatus.append(' ', link);
+      }
+    }
+
+    loadPublicRepositories();
+  </script>
 </body>
 </html>
